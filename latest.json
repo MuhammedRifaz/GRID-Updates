@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.3",
-    "notes":  "GRID v0.1.3: Updated Software Manual with Onboarding, Matrix Pricing, and Resumable OTA guides.",
-    "pub_date":  "2026-12-09T08:20:57Z",
+    "version":  "0.1.4",
+    "notes":  "GRID v0.1.4: Removed duplicate OS title bar (restored frameless custom TitleBar) and refined update check status.",
+    "pub_date":  "2026-12-09T08:38:39Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSCtNVDBYSWdhNE4zNW1xRFhaMUIvQVE0WXBqTUNxQ2ZJTUVTSXUwcC8wR1lWbU1DTjZ0QlpmUHFhSDU0RGltT2xQMk5tbDF6UjdBQU91Y3lINDdlSVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA0NDU3CWZpbGU6R1JJRF8wLjEuM194NjQtc2V0dXAuZXhlCkQ4YUFRVWRDVWh2b2JXQ0x3QjZwODN3MFRlWkExY0RpK3pubncvQ2VidnhpaEJlZ1ZpRHFZVzBQWnNMZWlkbmd1SjhnU3lpd2I0aTBXbUxHa3JPZUJBPT0K",
-                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.3/GRID_0.1.3_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSC9kY1BzdkVac1RwWFpGUFZtR2VSWkczc1hZS3dYVTBxYW1qcStWNmszL3pody9iZEl2ay9KVzgvVEgwYXNGTlBPclBEV1JGSlJ3ODFIZ0UzSm10WmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA1NDI2CWZpbGU6R1JJRF8wLjEuNF94NjQtc2V0dXAuZXhlCkFxUjhwZERHb0lSUmJmTTAzUTBwcDhLN2NiNm1ndlF1YnhjajFKNTM0SEtCand0VCtWYlQ0bjM4WXFoeHZtRllPOHRHRlpvV1pBNURrV01ZNm5LUkFRPT0K",
+                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.4/GRID_0.1.4_x64-setup.exe"
                                          }
                   }
 }
