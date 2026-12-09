@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.2",
-    "notes":  "GRID v0.1.2: Pause/Resume/Stop resumable OTA updates and First-Time Store Onboarding Wizard.",
-    "pub_date":  "2026-12-09T07:58:49Z",
+    "version":  "0.1.3",
+    "notes":  "GRID v0.1.3: Updated Software Manual with Onboarding, Matrix Pricing, and Resumable OTA guides.",
+    "pub_date":  "2026-12-09T08:20:57Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSHorNCtJWG9SM0JGSFJiQktqcldtVmFSVzFwbU92VEpaYUE5WDVzZUtVb3dHaHh3ay84d2FYZk5tYjNYaXI2elBueGZDbjFuNUZObXRaa2ZlM2IxK0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAzMTI5CWZpbGU6R1JJRF8wLjEuMl94NjQtc2V0dXAuZXhlClpBVnNHeHF5ckljRzdaUDh5ZzA3Vll4ZldTVno1T1VQNmJPMnR0TFBZcHhySDhIOG0zcjMxVFdqUEtQM2h6enZEVDNXeUlEZzJaL3lwMkRyMUF2SkJBPT0K",
-                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.2/GRID_0.1.2_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSCtNVDBYSWdhNE4zNW1xRFhaMUIvQVE0WXBqTUNxQ2ZJTUVTSXUwcC8wR1lWbU1DTjZ0QlpmUHFhSDU0RGltT2xQMk5tbDF6UjdBQU91Y3lINDdlSVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA0NDU3CWZpbGU6R1JJRF8wLjEuM194NjQtc2V0dXAuZXhlCkQ4YUFRVWRDVWh2b2JXQ0x3QjZwODN3MFRlWkExY0RpK3pubncvQ2VidnhpaEJlZ1ZpRHFZVzBQWnNMZWlkbmd1SjhnU3lpd2I0aTBXbUxHa3JPZUJBPT0K",
+                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.3/GRID_0.1.3_x64-setup.exe"
                                          }
                   }
 }
