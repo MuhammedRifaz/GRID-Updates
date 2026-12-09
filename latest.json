@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.4",
-    "notes":  "GRID v0.1.4: Removed duplicate OS title bar (restored frameless custom TitleBar) and refined update check status.",
-    "pub_date":  "2026-12-09T08:38:39Z",
+    "version":  "0.1.5",
+    "notes":  "GRID v0.1.5: Fixed BrowserRouter context for first-time Onboarding Wizard on fresh installs.",
+    "pub_date":  "2026-12-09T09:13:02Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSC9kY1BzdkVac1RwWFpGUFZtR2VSWkczc1hZS3dYVTBxYW1qcStWNmszL3pody9iZEl2ay9KVzgvVEgwYXNGTlBPclBEV1JGSlJ3ODFIZ0UzSm10WmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA1NDI2CWZpbGU6R1JJRF8wLjEuNF94NjQtc2V0dXAuZXhlCkFxUjhwZERHb0lSUmJmTTAzUTBwcDhLN2NiNm1ndlF1YnhjajFKNTM0SEtCand0VCtWYlQ0bjM4WXFoeHZtRllPOHRHRlpvV1pBNURrV01ZNm5LUkFRPT0K",
-                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.4/GRID_0.1.4_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSDR5ZmRRU1RrNlZzcnBQbVBxWXdLZGU0WUZ0MGJYMHJzcXVwU1RnVU44a09IQW1oOURQRTQ0NmEwOEEySUJ2eGttN0hVRDBrUFA0WGdqTjNTWXgxYkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA3NTgyCWZpbGU6R1JJRF8wLjEuNV94NjQtc2V0dXAuZXhlCmxINmVrcFZ2dnlQZ2hjdklMVHQya3c2NGJseE9zSDdEbFZSYTRPbHdmUkRtcGlCQmRiaTU2ejk0bHZ3c2xxU2Y2NnlBRVJpSTUwb2s2dUlxeEtDYUFnPT0K",
+                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.5/GRID_0.1.5_x64-setup.exe"
                                          }
                   }
 }
