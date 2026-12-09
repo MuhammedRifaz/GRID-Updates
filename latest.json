@@ -1,0 +1,11 @@
+{
+    "version":  "0.1.1",
+    "notes":  "GRID v0.1.1: Matrix pricing editor, rate sync, and seamless OTA updater.",
+    "pub_date":  "2026-12-09T07:26:26Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSDJGSC9oVEVUenRrY1hoSjNOVlpiL2p4Nk9iajdqbW9WSTdpSHpmQ3BNWjlyVmIrN1pac3FNZFZmaUdSUitmY1lkUGtyMU5sYmlvN0hHdHc3VVZqcWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAwMzc2CWZpbGU6R1JJRF8wLjEuMV94NjQtc2V0dXAuZXhlCkFLWGFuRXZjOUtyeE9UcDB3Rjlpb2lvN3hxRWw4MXBEdklmVTRVcVhPVTdzczZkUThxbE1DN2ZMbFdRRVluVmZWWE82b1JlWmFOellTb0h3RW82VEFRPT0K",
+                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.1/GRID_0.1.1_x64-setup.exe"
+                                         }
+                  }
+}
