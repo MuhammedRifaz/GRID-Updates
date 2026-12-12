@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.11",
-    "notes":  "GRID v0.1.11: Official GRID logo \u0026 icon across app, top bar, sidebar, splash \u0026 Owner Portal; customized NSIS installer UI (Warm Ivory Stone theme, custom Welcome/Finish copy, pre-install EULA page, Start Menu folder, Launch \u0026 Desktop Shortcut checkboxes, full Windows File Properties metadata, and EV/OV Authenticode cert hook).",
-    "pub_date":  "2026-12-12T17:35:06Z",
+    "version":  "0.1.12",
+    "notes":  "GRID v0.1.12: Added direct Win32 USBPRINT (USB001) \u0026 Virtual/Serial COM port (e.g. COM6 / EPSON COM Emulation) POS discovery \u0026 ESC/POS raw printing without requiring Windows Print Spooler, dual Pin 2/Pin 5 RJ11 cash drawer kick, and standalone Open Cash Drawer controls.",
+    "pub_date":  "2026-12-12T18:00:19Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSC96R09LanRoVGhlTHNHQ1NDUXBMV0JPOVhzL0xpcmxHb3NHK1VibitJY2ZrNmsvbFhnVkxSeldMWDEwQlFpRGhYMFU2SVZtaVArN0VxSnJ4Q2F5Y2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk2OTA1CWZpbGU6R1JJRF8wLjEuMTFfeDY0LXNldHVwLmV4ZQozUGNYd3Exdm95SmM2eTF0OC85ekJvUDFUR01TVHJIUUhrTEl0N1JaejBKM0k5T0ZzNmtNQUdmcElHa2YvRE5VMitudkhJeTFuTjNuS2hkdGJWSGpCQT09Cg==",
-                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.11/GRID_0.1.11_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSCtIVWlBUk5uRDFoVEo4aE53T3ZlUDVwWG5OSUJDbDBJUGo4a0RVVUVENjhnZk1ISWZFVDBORW1HVEpoSFhKMnV6dnd3djlhZnlVUmlENzhrczk5VXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk4NDE5CWZpbGU6R1JJRF8wLjEuMTJfeDY0LXNldHVwLmV4ZQp1NVJNQ1pRWEFCclRGRW5QOUhvS2d5bXg1bUZNRi9jYlM5YURNRitjTE5keEZ5NGRzeTMzNlJidy9wbENZMXBDdUpKNGFQOG5oSjQxa2tOTURPVXlCUT09Cg==",
+                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.12/GRID_0.1.12_x64-setup.exe"
                                          }
                   }
 }
