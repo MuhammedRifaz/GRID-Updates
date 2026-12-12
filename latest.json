@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.6",
-    "notes":  "GRID v0.1.6: Warm Ivory Stone default theme and clean UI deslop across onboarding, manual, and settings.",
-    "pub_date":  "2026-12-09T09:34:16Z",
+    "version":  "0.1.7",
+    "notes":  "GRID v0.1.7: Unified UI theme styling across Reports, Customers, Food, Notifications, Settings, and modals.",
+    "pub_date":  "2026-12-12T11:12:06Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSDFrdUNWcUJ2UnVpQy9KNXl0a1VwMGtGOTk4aHBsVFV1c1NnbXpsWnNMM0JkSi9EN3Q1dVVNT0RWdlBZSFkrbHVEYkMyUnUxM2JvTU9jL281eVRidmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA4NzUzCWZpbGU6R1JJRF8wLjEuNl94NjQtc2V0dXAuZXhlCmhLNjlXUzhWL1V6R0RDTWZGVmNxYkRCNkFmV29acUZaamtIMTg5U0dwdnhQbEl0OTlWZEZSK0JUWEtrV3Z5Q2VGYlh3UjNydFQvK3BvNm5oUmE0Y0J3PT0K",
-                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.6/GRID_0.1.6_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSDNMYjNoM2pxT3hsTFRXKzhJZUUrWStCN0dvTjUyVVV5Sk5BeEpuQVJ3cmNIMDN1NGFjODYzNVlidmxwNGcxL3BCMUpGV1ZhZmhHbnNKVW1RTmlxTXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDczOTI2CWZpbGU6R1JJRF8wLjEuN194NjQtc2V0dXAuZXhlCmIybEFIVjZNbWE5OHFkakNxelVHK3JVMm00T3F5cXcwM0RZUHZqcjEyYzFNOGJJdi82cldDOEx5M2dXWU51ZVU4akpmOWxUV01zU3dLdjdQUXlTcUNRPT0K",
+                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.7/GRID_0.1.7_x64-setup.exe"
                                          }
                   }
 }
