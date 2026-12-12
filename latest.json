@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.12",
-    "notes":  "GRID v0.1.12: Added direct Win32 USBPRINT (USB001) \u0026 Virtual/Serial COM port (e.g. COM6 / EPSON COM Emulation) POS discovery \u0026 ESC/POS raw printing without requiring Windows Print Spooler, dual Pin 2/Pin 5 RJ11 cash drawer kick, and standalone Open Cash Drawer controls.",
-    "pub_date":  "2026-12-12T18:00:19Z",
+    "version":  "0.1.13",
+    "notes":  "GRID v0.1.13: Added direct Rename Station controls across Stations and Settings \u003e Station Rates with live cloud sync.",
+    "pub_date":  "2026-12-12T18:37:38Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSCtIVWlBUk5uRDFoVEo4aE53T3ZlUDVwWG5OSUJDbDBJUGo4a0RVVUVENjhnZk1ISWZFVDBORW1HVEpoSFhKMnV6dnd3djlhZnlVUmlENzhrczk5VXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk4NDE5CWZpbGU6R1JJRF8wLjEuMTJfeDY0LXNldHVwLmV4ZQp1NVJNQ1pRWEFCclRGRW5QOUhvS2d5bXg1bUZNRi9jYlM5YURNRitjTE5keEZ5NGRzeTMzNlJidy9wbENZMXBDdUpKNGFQOG5oSjQxa2tOTURPVXlCUT09Cg==",
-                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.12/GRID_0.1.12_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSHpqZ0s0Y01xN2NNWXFkU2tkNXZpZUEzS3JrWjlIVnRzWFhKK3JiUCtJRWJwR2lCN280d3M4NDllRkVVZzBweXY5WVBoR0Q2ZEhmU0gzcGc0R3JZOEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAwNjU4CWZpbGU6R1JJRF8wLjEuMTNfeDY0LXNldHVwLmV4ZQp3b3lidlhWejljTkRXRVJjRlUwOFhDc2YvWUNDU1VnL2Q1eVhJMlZBNWdyaTgzVXdtSG5hU2VzU1laNyt4OEtzSGtpdFFEbUhWeG0rSnE4WkY2Z1JEdz09Cg==",
+                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.13/GRID_0.1.13_x64-setup.exe"
                                          }
                   }
 }
