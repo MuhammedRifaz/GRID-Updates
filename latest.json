@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.14",
-    "notes":  "GRID v0.1.14: Fixed Edit Station \u0026 Design modal clipping, added Station Type rename in Settings \u003e Station Rates (preserving all pricing rules), and replaced plain-text GRID branding with the official wordmark SVG/PNG.",
-    "pub_date":  "2026-12-12T18:51:03Z",
+    "version":  "0.1.15",
+    "notes":  "GRID v0.1.15: Enforced hardware Single-PC Cloud Lock \u0026 cryptographic device secrets, switched cloud sync to native Rust HTTPS transport, upgraded NSIS installer header \u0026 welcome/complete banners, and added WhatsApp OpenGraph preview for Owner Portal.",
+    "pub_date":  "2026-12-12T19:46:51Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSDJNRW0vOWVseWxLNG1jcGthbzlLRDhSUVA2cWNLZDk2RitvOTh4R01LUzZZeE9oTVNIL0dGL0hVTURkTWt6a1hMZGhIdHRiLzl3VUczVzBCVDBuN3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAxNDYzCWZpbGU6R1JJRF8wLjEuMTRfeDY0LXNldHVwLmV4ZQpmNUNqUDhPVUVMelhjSE5hVDk0cE5MR3dnUkRyYWpSejgybkxJS3J2NS9zOWhjbGpOM0lZSGhZVXZwcHBFWms1TG45TlBuWjJrbzRKZy80QjJVZkhBZz09Cg==",
-                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.14/GRID_0.1.14_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSDFocEFuVUVzdUVPTy9sNk0ybkZvTStJQUdkZGtNQUNxVnZsMmJLZk93WEk5R0FTdml3QVFGYmFmdkpNOUx5TEJZY3JzbDJxRW9QYWN0ZkZnY0RRTXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0ODExCWZpbGU6R1JJRF8wLjEuMTVfeDY0LXNldHVwLmV4ZQpBWDJEWTlNU25Gd0FUajQ4Ym5pUFkwNFdabld0WmcralRjTGxDYW51NzFoekF0YUVTSFRwV2lXajJJcGNkRTVieWpGdDJHOWNUWEdiSFdZNEQrN3NBUT09Cg==",
+                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.15/GRID_0.1.15_x64-setup.exe"
                                          }
                   }
 }
