@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.10",
-    "notes":  "GRID v0.1.10: Fixed Settings card overflow \u0026 Customers Directory layout clipping, updated Warm Ivory Stone accent to Charcoal Grey, added full-blueprint .gridbackup restore, factory reset in Settings, and .gridbackup import during Onboarding.",
-    "pub_date":  "2026-12-12T17:07:45Z",
+    "version":  "0.1.11",
+    "notes":  "GRID v0.1.11: Official GRID logo \u0026 icon across app, top bar, sidebar, splash \u0026 Owner Portal; customized NSIS installer UI (Warm Ivory Stone theme, custom Welcome/Finish copy, pre-install EULA page, Start Menu folder, Launch \u0026 Desktop Shortcut checkboxes, full Windows File Properties metadata, and EV/OV Authenticode cert hook).",
+    "pub_date":  "2026-12-12T17:35:06Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSHoxVjZ6RHRBenduRlBkK2IxSE5GbVJqcVJNTkxTVnpoVDZmRzB6aVJXQ0U2aFBzWm1DMyszTHJsTFJsS2gyOXRPZmZTTTBlMFNkVWFVOWJ6eEZYYWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk1MjY1CWZpbGU6R1JJRF8wLjEuMTBfeDY0LXNldHVwLmV4ZQovb0JIZm5zQlE3ZWFhWjlPV24vRDNhSUFaYm1OUzgyK3ZHQUV2TklrdDRFL0hjaUsraHBMZGw3eUNaV0gvN2tFcjh4R3FYRE1vVjRwWXpYOUZxZTdBQT09Cg==",
-                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.10/GRID_0.1.10_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSC96R09LanRoVGhlTHNHQ1NDUXBMV0JPOVhzL0xpcmxHb3NHK1VibitJY2ZrNmsvbFhnVkxSeldMWDEwQlFpRGhYMFU2SVZtaVArN0VxSnJ4Q2F5Y2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk2OTA1CWZpbGU6R1JJRF8wLjEuMTFfeDY0LXNldHVwLmV4ZQozUGNYd3Exdm95SmM2eTF0OC85ekJvUDFUR01TVHJIUUhrTEl0N1JaejBKM0k5T0ZzNmtNQUdmcElHa2YvRE5VMitudkhJeTFuTjNuS2hkdGJWSGpCQT09Cg==",
+                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.11/GRID_0.1.11_x64-setup.exe"
                                          }
                   }
 }
