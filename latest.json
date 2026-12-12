@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.8",
-    "notes":  "GRID v0.1.8: Added dedicated Membership sidebar tab with expiry alerts, WhatsApp renewal reminders, recorded membership payments in Revenue \u0026 Reports, pre-start member offered pricing preview, and decluttered Settings \u0026 Customer Profile layouts.",
-    "pub_date":  "2026-12-12T11:37:41Z",
+    "version":  "0.1.9",
+    "notes":  "GRID v0.1.9: Added complete Billing \u0026 Receipt system auto-generating formatted bills for every transaction (Sessions, Food, Memberships, Due Settlements) with Windows Print Dialog and automatic silent USB/Network POS thermal ESC/POS printing.",
+    "pub_date":  "2026-12-12T11:52:25Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSC9hSnExNVAyYmwyb3JhNUhldjRYY2JvZkNodTVRUnRyRi9YNjRkcnJ2Vk1wd0VFTm1YN3lyZHZuYm1UTEtmZzlzRXR4N0RxTWEyc0MwdSsyQ3laeHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc1NDYxCWZpbGU6R1JJRF8wLjEuOF94NjQtc2V0dXAuZXhlCkNOMHRVZ3BxeXoxdGk0QXBubXdDK2l5cjdkdk53M3FDMHpXMjZrSVBiS3oxejFWSEFjUUhUYkZHQ3ZkQnlUN3BxMml0M3VpclJmMFhDU3c4dVIrQUFRPT0K",
-                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.8/GRID_0.1.8_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSHdMRkJKcTNpc2xTaFNVc1Z2VnlJNDY1RUZOaU1lSms4c21abkZ1UHZQL1JiaXE3YVc1VkdzZUtGOE92Q3p1WnFXWE0xTHE5NDhhb2FqYlNta0IyU0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc2MzQ0CWZpbGU6R1JJRF8wLjEuOV94NjQtc2V0dXAuZXhlClYxNHJTdXRwL2MxOURWVGxLV29nNSs5cURkUUVNVVQvYWYyMVlISmxUejJpUkJ5bnJ5Wm80K2pLeHA4aDhFa1lZeW1rSXVUcTRLeU4zREV3QVZsWEJ3PT0K",
+                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.9/GRID_0.1.9_x64-setup.exe"
                                          }
                   }
 }
