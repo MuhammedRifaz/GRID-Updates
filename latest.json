@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.17",
-    "notes":  "GRID v0.1.17: Added live cloud sync for all food items, stock counts, walls/rooms, station pricing \u0026 memberships, added compulsory online License Key onboarding with offline tamper-proof expiry timer \u0026 renewal reminders, and removed the 7-day offline disconnect lockout.",
-    "pub_date":  "2026-12-13T07:29:12Z",
+    "version":  "0.1.18",
+    "notes":  "v0.1.18: Lock-screen .gridbackup export, Maintenance/X spacing fix, Plus Jakarta Sans ExtraBold brand typography, and mobile readiness.",
+    "pub_date":  "2026-12-13T08:40:43Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSDdHSk9GMm9BSVhTVHBiWWJyMlJwTkxPTzhjVDc1OVZLSEUvcFA4SHpibCthWDhKbUVCeHFmUkEvd0tGNWNJTG9hOElLTGp3WTE1bDBGSVlaenRYakFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ2OTUyCWZpbGU6R1JJRF8wLjEuMTdfeDY0LXNldHVwLmV4ZQpwNU1OL1VOaFJiWUZaMGNrbVN3dzBOSlBNdXQ0VW15ZXhlcGkxTW9oTDYwWmM5MW5LcG1OVFFES2pSd1RsVldzT0tzd2ZoYlliU0thMVM2YTE1OExEQT09Cg==",
-                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.17/GRID_0.1.17_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSDQ1eGlNb3c0NWtTRzVSN0huS1FSQitjeGI0UmY5dkU4MldYZXlsWTJXbWZ6OWVjYlNLWi9NdDdNNlFOaGZZQXlqWVc2aG9mMHgzbHArTHA2a3dyUGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTUxMDk4CWZpbGU6R1JJRF8wLjEuMThfeDY0LXNldHVwLmV4ZQpzcjdwUXQvZTV4bFducWR3Tmh6KzhPMGx6SXJtUk1JeTRnSDF3R1JFVC9sZXNpY0V1NXlyeVhhYUZreTUzNy85Ukdhd3FDR0NTOU5YZEMyNXZNOGxEUT09Cg==",
+                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.18/GRID_0.1.18_x64-setup.exe"
                                          }
                   }
 }
