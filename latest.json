@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.16",
-    "notes":  "GRID v0.1.16: Synced bookings to Owner Portal, added saved customer phone autofill in Bookings, fixed real cafe Store Name sync in Admin Console, and enforced 3 independent remote Admin switches (Updates, Cloud Sync, and tamper-resistant offline-enforced Full Software Lock).",
-    "pub_date":  "2026-12-13T07:01:37Z",
+    "version":  "0.1.17",
+    "notes":  "GRID v0.1.17: Added live cloud sync for all food items, stock counts, walls/rooms, station pricing \u0026 memberships, added compulsory online License Key onboarding with offline tamper-proof expiry timer \u0026 renewal reminders, and removed the 7-day offline disconnect lockout.",
+    "pub_date":  "2026-12-13T07:29:12Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSDJMejFLY2tPZ3FzS0craURFaXRjUUt0YzVBejBRTGhXa1JKTlpSU3FNNEdxMi9BRU0xNWV6LzNWYUszdmVBSkdhU1FnNlF5cVZJaS9qMTVuVjBkSFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ1Mjk2CWZpbGU6R1JJRF8wLjEuMTZfeDY0LXNldHVwLmV4ZQpuWUt1SHRXdThja21XcEZpWU4xRHVkLzhrbWhXQ0FheFdxd0xubVZ4TC9DMkZOelFzalN6NXd4WFFOa1JqTlRycGR2OFdIYjYrVFozSnYxMUJEM3BEZz09Cg==",
-                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.16/GRID_0.1.16_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMlc0NEhlUUdZSDdHSk9GMm9BSVhTVHBiWWJyMlJwTkxPTzhjVDc1OVZLSEUvcFA4SHpibCthWDhKbUVCeHFmUkEvd0tGNWNJTG9hOElLTGp3WTE1bDBGSVlaenRYakFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ2OTUyCWZpbGU6R1JJRF8wLjEuMTdfeDY0LXNldHVwLmV4ZQpwNU1OL1VOaFJiWUZaMGNrbVN3dzBOSlBNdXQ0VW15ZXhlcGkxTW9oTDYwWmM5MW5LcG1OVFFES2pSd1RsVldzT0tzd2ZoYlliU0thMVM2YTE1OExEQT09Cg==",
+                                             "url":  "https://github.com/MuhammedRifaz/GRID-Updates/releases/download/v0.1.17/GRID_0.1.17_x64-setup.exe"
                                          }
                   }
 }
